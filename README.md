@@ -1,4 +1,4 @@
-DC Circuit Solver & Simulator
+Badar RIAZ:                                                                                                                                                                              DC Circuit Solver & Simulator
 
 A web-based interactive circuit simulator that lets you draw electrical schematics, place components, and automatically calculate voltage and current values across your circuit.
 
